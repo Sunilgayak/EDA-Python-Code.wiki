@@ -1,0 +1,15 @@
+
+1657391400] CURRENT HOST STATE: CloudPlatform-OldInfra-ManagementServer;UP;HARD;1;PING OK - Packet loss = 0%, RTA = 1.96 ms
+[1657391400] CURRENT HOST STATE: DATACOLLECTOR002;UP;HARD;1;PING OK - Packet loss = 0%, RTA = 0.47 ms
+[1657391400] CURRENT HOST STATE: Domainaditional;UP;HARD;1;PING OK - Packet loss = 0%, RTA = 1.68 ms
+[1657391400] CURRENT HOST STATE: ESXi_Host_NewCloudEnclosure;UP;HARD;1;PING OK - Packet loss = 0%, RTA = 0.49 ms
+[1657391400] CURRENT HOST STATE: LoadBalancer01;UP;HARD;1;PING OK - Packet loss = 0%, RTA = 1.08 ms
+[1657391400] CURRENT HOST STATE: Manageengine;UP;HARD;1;PING OK - Packet loss = 0%, RTA = 1.12 ms
+[1657391400] CURRENT HOST STATE: MySqlServer;UP;HARD;1;PING OK - Packet loss = 0%, RTA = 0.63 ms
+[1657391400] CURRENT HOST STATE: NizamWin2k12Srv2;UP;HARD;1;PING OK - Packet loss = 0%, RTA = 1.14 ms
+[1657391400] CURRENT HOST STATE: NizamWinServer01;UP;HARD;1;PING OK - Packet loss = 0%, RTA = 1.44 ms
+[1657391400] CURRENT HOST STATE: ROCD5Ubuntu;UP;HARD;1;PING OK - Packet loss = 0%, RTA = 0.51 ms
+[1657391400] CURRENT HOST STATE: RasaNLU;UP;HARD;1;PING OK - Packet loss = 0%, RTA = 0.75 ms
+[1657391400] CURRENT HOST STATE: ResearchSwathi;DOWN;HARD;10;(Host check timed out after 30.01 seconds)
+[1657391400] CURRENT HOST STATE: RimNexGenApplication;UP;HARD;1;PING OK - Packet los[1657391400] CURRENT HOST STATE: Ayehu;DOWN;HARD;10;(Host check timed out after 30.01 seconds)s = 0%, RTA = 0.69 ms
+[1657391400] CURRENT HOST STATE: RimNexGenDatabase;UP;HARD;1;PING OK - Packet loss = 0%, RTA = 0.58 ms
