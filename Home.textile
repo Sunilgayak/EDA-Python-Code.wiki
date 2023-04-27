@@ -1,5 +1,9 @@
-
-1657391400] CURRENT HOST STATE: CloudPlatform-OldInfra-ManagementServer;UP;HARD;1;PING OK - Packet loss = 0%, RTA = 1.96 ms
+[1657391400] LOG ROTATION: DAILY
+[1657391400] LOG VERSION: 2.0
+[1657391400] CURRENT HOST STATE: Ayehu;DOWN;HARD;10;(Host check timed out after 30.01 seconds)
+[1657391400] CURRENT HOST STATE: CITRIXADC;UP;HARD;1;PING OK - Packet loss = 0%, RTA = 0.47 ms
+[1657391400] CURRENT HOST STATE: CloudPlatform-NewInfra-ManagementServer;UP;HARD;1;PING OK - Packet loss = 0%, RTA = 0.48 ms
+[1657391400] CURRENT HOST STATE: CloudPlatform-OldInfra-ManagementServer;UP;HARD;1;PING OK - Packet loss = 0%, RTA = 1.96 ms
 [1657391400] CURRENT HOST STATE: DATACOLLECTOR002;UP;HARD;1;PING OK - Packet loss = 0%, RTA = 0.47 ms
 [1657391400] CURRENT HOST STATE: Domainaditional;UP;HARD;1;PING OK - Packet loss = 0%, RTA = 1.68 ms
 [1657391400] CURRENT HOST STATE: ESXi_Host_NewCloudEnclosure;UP;HARD;1;PING OK - Packet loss = 0%, RTA = 0.49 ms
@@ -11,5 +15,211 @@
 [1657391400] CURRENT HOST STATE: ROCD5Ubuntu;UP;HARD;1;PING OK - Packet loss = 0%, RTA = 0.51 ms
 [1657391400] CURRENT HOST STATE: RasaNLU;UP;HARD;1;PING OK - Packet loss = 0%, RTA = 0.75 ms
 [1657391400] CURRENT HOST STATE: ResearchSwathi;DOWN;HARD;10;(Host check timed out after 30.01 seconds)
-[1657391400] CURRENT HOST STATE: RimNexGenApplication;UP;HARD;1;PING OK - Packet los[1657391400] CURRENT HOST STATE: Ayehu;DOWN;HARD;10;(Host check timed out after 30.01 seconds)s = 0%, RTA = 0.69 ms
+[1657391400] CURRENT HOST STATE: RimNexGenApplication;UP;HARD;1;PING OK - Packet loss = 0%, RTA = 0.69 ms
 [1657391400] CURRENT HOST STATE: RimNexGenDatabase;UP;HARD;1;PING OK - Packet loss = 0%, RTA = 0.58 ms
+[1657391400] CURRENT HOST STATE: SurenderRnD;DOWN;HARD;10;(Host check timed out after 30.01 seconds)
+[1657391400] CURRENT HOST STATE: Swathichatbot;UP;HARD;1;PING OK - Packet loss = 0%, RTA = 0.54 ms
+[1657391400] CURRENT HOST STATE: TECHLAB;UP;HARD;1;PING OK - Packet loss = 0%, RTA = 3.79 ms
+[1657391400] CURRENT HOST STATE: TECHLAB-3D1;UP;HARD;1;PING OK - Packet loss = 0%, RTA = 1.44 ms
+[1657391400] CURRENT HOST STATE: TECHLABWC-1D1;UP;HARD;1;PING OK - Packet loss = 0%, RTA = 1.79 ms
+[1657391400] CURRENT HOST STATE: TLW12R2XNCPAN136;UP;HARD;1;PING OK - Packet loss = 0%, RTA = 1.48 ms
+[1657391400] CURRENT HOST STATE: TLWIN10ESX133;UP;HARD;1;PING OK - Packet loss = 0%, RTA = 1.25 ms
+[1657391400] CURRENT HOST STATE: Techlab-CoreSwitch1;UP;HARD;1;PING OK - Packet loss = 0%, RTA = 0.92 ms
+[1657391400] CURRENT HOST STATE: VCNTR5DOT5TCHLB;UP;HARD;1;PING OK - Packet loss = 0%, RTA = 0.82 ms
+[1657391400] CURRENT HOST STATE: WIN16LDBALNODE2;UP;HARD;1;PING OK - Packet loss = 0%, RTA = 1.34 ms
+[1657391400] CURRENT HOST STATE: Xen-RajeshSajja;UP;HARD;1;PING OK - Packet loss = 0%, RTA = 0.85 ms
+[1657391400] CURRENT HOST STATE: XenAgent2;UP;HARD;1;PING OK - Packet loss = 0%, RTA = 1.58 ms
+[1657391400] CURRENT HOST STATE: XenServerCEC01;UP;HARD;1;PING OK - Packet loss = 0%, RTA = 0.38 ms
+[1657391400] CURRENT HOST STATE: XenServerCEC02;UP;HARD;1;PING OK - Packet loss = 0%, RTA = 0.39 ms
+[1657391400] CURRENT HOST STATE: XenServerDockerhost;UP;HARD;1;PING OK - Packet loss = 0%, RTA = 0.32 ms
+[1657391400] CURRENT HOST STATE: XenServerNode002;UP;HARD;1;PING OK - Packet loss = 0%, RTA = 0.44 ms
+[1657391400] CURRENT HOST STATE: XenServerOldInfra-InfraServer;UP;HARD;1;PING OK - Packet loss = 0%, RTA = 0.35 ms
+[1657391400] CURRENT HOST STATE: XenServerOldInfra-NODE1;UP;HARD;1;PING OK - Packet loss = 0%, RTA = 0.32 ms
+[1657391400] CURRENT HOST STATE: XenServerOldInfra-NODE2;UP;HARD;1;PING OK - Packet loss = 0%, RTA = 0.63 ms
+[1657391400] CURRENT HOST STATE: XenServerOldInfra-NODE3;UP;HARD;1;PING OK - Packet loss = 0%, RTA = 0.37 ms
+[1657391400] CURRENT HOST STATE: XenServerOldInfra-NODE4;UP;HARD;1;PING OK - Packet loss = 0%, RTA = 0.38 ms
+[1657391400] CURRENT HOST STATE: XenServerOldInfra-NODE5;UP;HARD;1;PING OK - Packet loss = 0%, RTA = 0.39 ms
+[1657391400] CURRENT HOST STATE: XenServerTechlabDMZ;UP;HARD;1;PING OK - Packet loss = 0%, RTA = 0.32 ms
+[1657391400] CURRENT HOST STATE: XenServerXenhost1;UP;HARD;1;PING OK - Packet loss = 0%, RTA = 0.45 ms
+[1657391400] CURRENT HOST STATE: akhil;UP;HARD;1;PING OK - Packet loss = 0%, RTA = 0.56 ms
+[1657391400] CURRENT HOST STATE: anomalynagios;UP;HARD;1;PING OK - Packet loss = 0%, RTA = 0.06 ms
+[1657391400] CURRENT HOST STATE: ansible-controller;UP;HARD;1;PING OK - Packet loss = 0%, RTA = 0.45 ms
+[1657391400] CURRENT HOST STATE: dockeruser_vm;UP;HARD;1;PING OK - Packet loss = 0%, RTA = 0.46 ms
+[1657391400] CURRENT HOST STATE: elasticsearchuser_vm;UP;HARD;1;PING OK - Packet loss = 0%, RTA = 0.47 ms
+[1657391400] CURRENT HOST STATE: gina;UP;HARD;1;PING OK - Packet loss = 0%, RTA = 1.81 ms
+[1657391400] CURRENT HOST STATE: hploadrunner1;UP;HARD;1;PING OK - Packet loss = 0%, RTA = 1.02 ms
+[1657391400] CURRENT HOST STATE: localhost;UP;HARD;1;PING OK - Packet loss = 0%, RTA = 0.12 ms
+[1657391400] CURRENT HOST STATE: mobility2;UP;HARD;1;PING OK - Packet loss = 0%, RTA = 0.63 ms
+[1657391400] CURRENT HOST STATE: nagiosnmailsrvr;UP;HARD;1;PING OK - Packet loss = 0%, RTA = 0.58 ms
+[1657391400] CURRENT HOST STATE: prasad_vm;DOWN;HARD;10;(Host check timed out after 30.01 seconds)
+[1657391400] CURRENT HOST STATE: saketh;DOWN;HARD;10;(Host check timed out after 30.01 seconds)
+[1657391400] CURRENT HOST STATE: techlabad;UP;HARD;1;PING OK - Packet loss = 0%, RTA = 1.19 ms
+[1657391400] CURRENT HOST STATE: techlabpc09;UP;HARD;1;PING OK - Packet loss = 0%, RTA = 0.80 ms
+[1657391400] CURRENT HOST STATE: techlabsqlsrvr;UP;HARD;1;PING OK - Packet loss = 0%, RTA = 3.54 ms
+[1657391400] CURRENT HOST STATE: xencontroller;UP;HARD;1;PING OK - Packet loss = 0%, RTA = 1.30 ms
+[1657391400] CURRENT SERVICE STATE: Ayehu;CPU Load;CRITICAL;HARD;3;CRITICAL - Socket timeout after 10 seconds
+[1657391400] CURRENT SERVICE STATE: Ayehu;Explorer;CRITICAL;HARD;3;CRITICAL - Socket timeout after 10 seconds
+[1657391400] CURRENT SERVICE STATE: Ayehu;Memory Usage;CRITICAL;HARD;3;CRITICAL - Socket timeout after 10 seconds
+[1657391400] CURRENT SERVICE STATE: Ayehu;NSClient++ Version;CRITICAL;HARD;3;CRITICAL - Socket timeout after 10 seconds
+[1657391400] CURRENT SERVICE STATE: Ayehu;Uptime;CRITICAL;HARD;3;CRITICAL - Socket timeout after 10 seconds
+[1657391400] CURRENT SERVICE STATE: Ayehu;W3SVC;CRITICAL;HARD;3;CRITICAL - Socket timeout after 10 seconds
+[1657391400] CURRENT SERVICE STATE: Ayehu;citrix xen guest agent;CRITICAL;HARD;3;CRITICAL - Socket timeout after 10 seconds
+[1657391400] CURRENT SERVICE STATE: Ayehu;eyeShare Email Server;CRITICAL;HARD;3;CRITICAL - Socket timeout after 10 seconds
+[1657391400] CURRENT SERVICE STATE: Ayehu;eyeShare Executor;CRITICAL;HARD;3;CRITICAL - Socket timeout after 10 seconds
+[1657391400] CURRENT SERVICE STATE: Ayehu;eyeShare Server;CRITICAL;HARD;3;CRITICAL - Socket timeout after 10 seconds
+[1657391400] CURRENT SERVICE STATE: Ayehu;eyeShareSchedulerServer;CRITICAL;HARD;3;CRITICAL - Socket timeout after 10 seconds
+[1657391400] CURRENT SERVICE STATE: Ayehu;eyeShareServiceNowServer;CRITICAL;HARD;3;CRITICAL - Socket timeout after 10 seconds
+[1657391400] CURRENT SERVICE STATE: CITRIXADC;Current Load;OK;HARD;1;OK - load average: 0.12, 0.12, 0.14
+[1657391400] CURRENT SERVICE STATE: CITRIXADC;Current Users;OK;HARD;1;USERS OK - 5 users currently logged in
+[1657391400] CURRENT SERVICE STATE: CITRIXADC;PING;OK;HARD;1;PING OK - Packet loss = 0%, RTA = 0.52 ms
+[1657391400] CURRENT SERVICE STATE: CITRIXADC;Root Partition;OK;HARD;1;DISK OK - free space: / 33494 MB (65% inode=99%):
+[1657391400] CURRENT SERVICE STATE: CITRIXADC;SSH;OK;HARD;1;SSH OK - OpenSSH_8.2 (protocol 2.0)
+[1657391400] CURRENT SERVICE STATE: CITRIXADC;Swap Usage;OK;HARD;1;SWAP OK - 68% free (2673 MB out of 3967 MB)
+[1657391400] CURRENT SERVICE STATE: CITRIXADC;Total Processes;OK;HARD;1;PROCS OK: 85 processes with STATE = RSZDT
+[1657391400] CURRENT SERVICE STATE: CloudPlatform-NewInfra-ManagementServer;Current Load;OK;HARD;1;OK - load average: 0.14, 0.13, 0.14
+[1657391400] CURRENT SERVICE STATE: CloudPlatform-NewInfra-ManagementServer;Current Users;OK;HARD;1;USERS OK - 5 users currently logged in
+[1657391400] CURRENT SERVICE STATE: CloudPlatform-NewInfra-ManagementServer;PING;OK;HARD;1;PING OK - Packet loss = 0%, RTA = 0.38 ms
+[1657391400] CURRENT SERVICE STATE: CloudPlatform-NewInfra-ManagementServer;SSH;OK;HARD;1;SSH OK - OpenSSH_5.3 (protocol 2.0)
+[1657391400] CURRENT SERVICE STATE: CloudPlatform-NewInfra-ManagementServer;Swap Usage;OK;HARD;1;SWAP OK - 68% free (2673 MB out of 3967 MB)
+[1657391400] CURRENT SERVICE STATE: CloudPlatform-NewInfra-ManagementServer;Total Processes;OK;HARD;1;PROCS OK: 94 processes with STATE = RSZDT
+[1657391400] CURRENT SERVICE STATE: CloudPlatform-OldInfra-ManagementServer;Current Load;OK;HARD;1;OK - load average: 0.51, 0.20, 0.16
+[1657391400] CURRENT SERVICE STATE: CloudPlatform-OldInfra-ManagementServer;Current Users;OK;HARD;1;USERS OK - 5 users currently logged in
+[1657391400] CURRENT SERVICE STATE: CloudPlatform-OldInfra-ManagementServer;PING;OK;HARD;1;PING OK - Packet loss = 0%, RTA = 0.43 ms
+[1657391400] CURRENT SERVICE STATE: CloudPlatform-OldInfra-ManagementServer;SSH;OK;HARD;1;SSH OK - OpenSSH_5.3 (protocol 2.0)
+[1657391400] CURRENT SERVICE STATE: CloudPlatform-OldInfra-ManagementServer;Swap Usage;OK;HARD;1;SWAP OK - 68% free (2673 MB out of 3967 MB)
+[1657391400] CURRENT SERVICE STATE: CloudPlatform-OldInfra-ManagementServer;Total Processes;OK;HARD;1;PROCS OK: 64 processes with STATE = RSZDT
+[1657391400] CURRENT SERVICE STATE: DATACOLLECTOR002;Current Load;OK;HARD;1;OK - load average: 0.51, 0.20, 0.16
+[1657391400] CURRENT SERVICE STATE: DATACOLLECTOR002;Current Users;OK;HARD;1;USERS OK - 5 users currently logged in
+[1657391400] CURRENT SERVICE STATE: DATACOLLECTOR002;PING;OK;HARD;1;PING OK - Packet loss = 0%, RTA = 0.45 ms
+[1657391400] CURRENT SERVICE STATE: DATACOLLECTOR002;Root Partition;OK;HARD;1;DISK OK - free space: / 33494 MB (65% inode=99%):
+[1657391400] CURRENT SERVICE STATE: DATACOLLECTOR002;SSH;OK;HARD;1;SSH OK - OpenSSH_7.2p2 Ubuntu-4ubuntu2.10 (protocol 2.0)
+[1657391400] CURRENT SERVICE STATE: DATACOLLECTOR002;Swap Usage;OK;HARD;1;SWAP OK - 68% free (2673 MB out of 3967 MB)
+[1657391400] CURRENT SERVICE STATE: DATACOLLECTOR002;Total Processes;OK;HARD;1;PROCS OK: 59 processes with STATE = RSZDT
+[1657391400] CURRENT SERVICE STATE: Domainaditional;ADWS;WARNING;HARD;3;could not fetch information from server
+[1657391400] CURRENT SERVICE STATE: Domainaditional;C:\ Drive Space;WARNING;HARD;3;could not fetch information from server
+[1657391400] CURRENT SERVICE STATE: Domainaditional;CPU Load;WARNING;HARD;3;could not fetch information from server
+[1657391400] CURRENT SERVICE STATE: Domainaditional;DNS;WARNING;HARD;3;could not fetch information from server
+[1657391400] CURRENT SERVICE STATE: Domainaditional;Kdc;WARNING;HARD;3;could not fetch information from server
+[1657391400] CURRENT SERVICE STATE: Domainaditional;Memory Usage;WARNING;HARD;3;could not fetch information from server
+[1657391400] CURRENT SERVICE STATE: Domainaditional;NSClient++ Version;WARNING;SOFT;2;could not fetch information from server
+[1657391400] CURRENT SERVICE STATE: Domainaditional;NTDS;WARNING;HARD;3;could not fetch information from server
+[1657391400] CURRENT SERVICE STATE: Domainaditional;Netlogon;UNKNOWN;HARD;3;could not fetch information from server
+[1657391400] CURRENT SERVICE STATE: Domainaditional;SepMasterService;WARNING;HARD;3;could not fetch information from server
+[1657391400] CURRENT SERVICE STATE: Domainaditional;Uptime;WARNING;HARD;3;could not fetch information from server
+[1657391400] CURRENT SERVICE STATE: Domainaditional;VMTools;WARNING;HARD;3;could not fetch information from server
+[1657391400] CURRENT SERVICE STATE: Domainaditional;W3SVC;WARNING;HARD;3;could not fetch information from server
+[1657391400] CURRENT SERVICE STATE: ESXi_Host_NewCloudEnclosure;Current Load;OK;HARD;1;OK - load average: 0.19, 0.14, 0.14
+[1657391400] CURRENT SERVICE STATE: ESXi_Host_NewCloudEnclosure;Current Users;OK;HARD;1;USERS OK - 5 users currently logged in
+[1657391400] CURRENT SERVICE STATE: ESXi_Host_NewCloudEnclosure;HTTP;OK;HARD;1;HTTP OK: HTTP/1.1 301 Moved Permanently - 232 bytes in 0.002 second response time
+[1657391400] CURRENT SERVICE STATE: ESXi_Host_NewCloudEnclosure;PING;OK;HARD;1;PING OK - Packet loss = 0%, RTA = 0.79 ms
+[1657391400] CURRENT SERVICE STATE: ESXi_Host_NewCloudEnclosure;Root Partition;OK;HARD;1;DISK OK - free space: / 33494 MB (65% inode=99%):
+[1657391400] CURRENT SERVICE STATE: ESXi_Host_NewCloudEnclosure;SSH;OK;HARD;1;SSH OK - OpenSSH_5.6 (protocol 2.0)
+[1657391400] CURRENT SERVICE STATE: ESXi_Host_NewCloudEnclosure;Swap Usage;OK;HARD;1;SWAP OK - 68% free (2673 MB out of 3967 MB)
+[1657391400] CURRENT SERVICE STATE: ESXi_Host_NewCloudEnclosure;Total Processes;OK;HARD;1;PROCS OK: 102 processes with STATE = RSZDT
+[1657391400] CURRENT SERVICE STATE: LoadBalancer01;C:\ Drive Space;OK;HARD;1;c:\ - total: 99.51 Gb - used: 18.92 Gb (19%) - free 80.59 Gb (81%)
+[1657391400] CURRENT SERVICE STATE: LoadBalancer01;CPU Load;OK;HARD;1;CPU Load 0% (1 min average)
+[1657391400] CURRENT SERVICE STATE: LoadBalancer01;Explorer;OK;HARD;1;explorer.exe: Running
+[1657391400] CURRENT SERVICE STATE: LoadBalancer01;Memory Usage;OK;HARD;1;Memory usage: total:9463.69 MB - used: 1768.48 MB (19%) - free: 7695.21 MB (81%)
+[1657391400] CURRENT SERVICE STATE: LoadBalancer01;NSClient++ Version;OK;HARD;1;NSClient++ 0,4,1,73 2012-12-17
+[1657391400] CURRENT SERVICE STATE: LoadBalancer01;Uptime;OK;HARD;1;System Uptime - 39 day(s) 8 hour(s) 42 minute(s)
+[1657391400] CURRENT SERVICE STATE: LoadBalancer01;W3SVC;OK;HARD;1;W3SVC: Started
+[1657391400] CURRENT SERVICE STATE: LoadBalancer01;nscp;OK;HARD;1;nscp: Started
+[1657391400] CURRENT SERVICE STATE: Manageengine;CPU Load;OK;HARD;1;CPU Load 4% (1 min average)
+[1657391400] CURRENT SERVICE STATE: Manageengine;Explorer;CRITICAL;HARD;3;Explorer.exe: not running
+[1657391400] CURRENT SERVICE STATE: Manageengine;IISADMIN;CRITICAL;HARD;3;IISADMIN: Not found
+[1657391400] CURRENT SERVICE STATE: Manageengine;Memory Usage;OK;HARD;1;Memory usage: total:10103.70 MB - used: 4385.71 MB (43%) - free: 5717.99 MB (57%)
+[1657391400] CURRENT SERVICE STATE: Manageengine;NSClient++ Version;OK;HARD;1;NSClient++ 0,4,1,73 2012-12-17
+[1657391400] CURRENT SERVICE STATE: Manageengine;OpManager;OK;HARD;1;OpManager: Started
+[1657391400] CURRENT SERVICE STATE: Manageengine;Uptime;OK;HARD;1;System Uptime - 155 day(s) 4 hour(s) 8 minute(s)
+[1657391400] CURRENT SERVICE STATE: Manageengine;W3SVC;CRITICAL;HARD;3;W3SVC: Not found
+[1657391400] CURRENT SERVICE STATE: MySqlServer;CPU_Load;UNKNOWN;HARD;4;NRPE: Command 'cpu_load' not defined
+[1657391400] CURRENT SERVICE STATE: MySqlServer;Current Load;UNKNOWN;HARD;4;check_load: Could not parse arguments
+[1657391400] CURRENT SERVICE STATE: MySqlServer;Current Users;UNKNOWN;HARD;4;(No output returned from plugin)
+[1657391400] CURRENT SERVICE STATE: MySqlServer;Custom Disk Checker In Python;UNKNOWN;HARD;3;NRPE: Command 'usedspace_python' not defined
+[1657391400] CURRENT SERVICE STATE: MySqlServer;Memory Usage;OK;HARD;1;(No output returned from plugin)
+[1657391400] CURRENT SERVICE STATE: MySqlServer;Memory_Load;UNKNOWN;HARD;4;NRPE: Command 'CPU_Utilization.py' not defined
+[1657391400] CURRENT SERVICE STATE: MySqlServer;Mysql_server_check;UNKNOWN;HARD;4;NRPE: Command 'check_mysql1' not defined
+[1657391400] CURRENT SERVICE STATE: MySqlServer;PING;OK;HARD;1;PING OK - Packet loss = 0%, RTA = 0.74 ms
+[1657391400] CURRENT SERVICE STATE: MySqlServer;Root Partition;UNKNOWN;HARD;4;check_disk: Could not parse arguments
+[1657391400] CURRENT SERVICE STATE: MySqlServer;SSH;OK;HARD;1;SSH OK - OpenSSH_7.4 (protocol 2.0)
+[1657391400] CURRENT SERVICE STATE: MySqlServer;Swap Usage;UNKNOWN;HARD;4;check_swap: Could not parse arguments
+[1657391400] CURRENT SERVICE STATE: MySqlServer;Total Processes;OK;HARD;1;PROCS OK: 123 processes
+[1657391400] CURRENT SERVICE STATE: NizamWin2k12Srv2;C:\ Drive Space;OK;HARD;1;c:\ - total: 49.66 Gb - used: 20.77 Gb (42%) - free 28.89 Gb (58%)
+[1657391400] CURRENT SERVICE STATE: NizamWin2k12Srv2;CPU Load;OK;HARD;1;CPU Load 0% (5 min average)
+[1657391400] CURRENT SERVICE STATE: NizamWin2k12Srv2;Explorer;OK;HARD;1;explorer.exe: Running
+[1657391400] CURRENT SERVICE STATE: NizamWin2k12Srv2;Memory Usage;OK;HARD;1;Memory usage: total:4791.65 MB - used: 1915.36 MB (40%) - free: 2876.29 MB (60%)
+[1657391400] CURRENT SERVICE STATE: NizamWin2k12Srv2;NSClient++ Version;OK;HARD;1;NSClient++ 0,4,1,73 2012-12-17
+[1657391400] CURRENT SERVICE STATE: NizamWin2k12Srv2;Uptime;OK;HARD;1;System Uptime - 211 day(s) 4 hour(s) 16 minute(s)
+[1657391400] CURRENT SERVICE STATE: NizamWin2k12Srv2;W3SVC;OK;HARD;1;W3SVC: Started
+[1657391400] CURRENT SERVICE STATE: NizamWinServer01;C:\ Drive Space;CRITICAL;HARD;3;c:\ - total: 49.66 Gb - used: 45.37 Gb (91%) - free 4.29 Gb (9%)
+[1657391400] CURRENT SERVICE STATE: NizamWinServer01;CPU Load;OK;HARD;1;CPU Load 0% (5 min average)
+[1657391400] CURRENT SERVICE STATE: NizamWinServer01;Explorer;OK;HARD;1;explorer.exe: Running
+[1657391400] CURRENT SERVICE STATE: NizamWinServer01;Memory Usage;OK;HARD;1;Memory usage: total:7159.67 MB - used: 2588.07 MB (36%) - free: 4571.60 MB (64%)
+[1657391400] CURRENT SERVICE STATE: NizamWinServer01;NSClient++ Version;OK;HARD;1;NSClient++ 0,4,1,73 2012-12-17
+[1657391400] CURRENT SERVICE STATE: NizamWinServer01;Uptime;OK;HARD;1;System Uptime - 207 day(s) 2 hour(s) 6 minute(s)
+[1657391400] CURRENT SERVICE STATE: NizamWinServer01;W3SVC;OK;HARD;1;W3SVC: Started
+[1657391400] CURRENT SERVICE STATE: ROCD5Ubuntu;Current Load;OK;HARD;1;OK - load average: 0.14, 0.13, 0.14
+[1657391400] CURRENT SERVICE STATE: ROCD5Ubuntu;Current Users;OK;HARD;1;USERS OK - 5 users currently logged in
+[1657391400] CURRENT SERVICE STATE: ROCD5Ubuntu;PING;OK;HARD;1;PING OK - Packet loss = 0%, RTA = 0.86 ms
+[1657391400] CURRENT SERVICE STATE: ROCD5Ubuntu;SSH;OK;HARD;1;SSH OK - OpenSSH_7.4p1 Ubuntu-10 (protocol 2.0)
+[1657391400] CURRENT SERVICE STATE: ROCD5Ubuntu;Swap Usage;OK;HARD;1;SWAP OK - 68% free (2673 MB out of 3967 MB)
+[1657391400] CURRENT SERVICE STATE: ROCD5Ubuntu;Total Processes;OK;HARD;1;PROCS OK: 71 processes with STATE = RSZDT
+[1657391400] CURRENT SERVICE STATE: RasaNLU;C:\ Drive Space;OK;HARD;1;c:\ - total: 99.66 Gb - used: 79.21 Gb (79%) - free 20.45 Gb (21%)
+[1657391400] CURRENT SERVICE STATE: RasaNLU;CPU Load;OK;HARD;1;CPU Load 4% (5 min average)
+[1657391400] CURRENT SERVICE STATE: RasaNLU;Memory Usage;OK;HARD;1;Memory usage: total:14135.73 MB - used: 1965.16 MB (14%) - free: 12170.57 MB (86%)
+[1657391400] CURRENT SERVICE STATE: RasaNLU;NSClient++ Version;OK;HARD;1;NSClient++ 0,4,1,73 2012-12-17
+[1657391400] CURRENT SERVICE STATE: RasaNLU;Uptime;OK;HARD;1;System Uptime - 74 day(s) 8 hour(s) 16 minute(s)
+[1657391400] CURRENT SERVICE STATE: ResearchSwathi;C:\ Drive Space;CRITICAL;HARD;3;CRITICAL - Socket timeout after 10 seconds
+[1657391400] CURRENT SERVICE STATE: ResearchSwathi;CPU Load;CRITICAL;HARD;3;CRITICAL - Socket timeout after 10 seconds
+[1657391400] CURRENT SERVICE STATE: ResearchSwathi;Memory Usage;CRITICAL;HARD;3;CRITICAL - Socket timeout after 10 seconds
+[1657391400] CURRENT SERVICE STATE: ResearchSwathi;NSClient++ Version;CRITICAL;HARD;3;CRITICAL - Socket timeout after 10 seconds
+[1657391400] CURRENT SERVICE STATE: ResearchSwathi;Uptime;CRITICAL;HARD;3;CRITICAL - Socket timeout after 10 seconds
+[1657391400] CURRENT SERVICE STATE: RimNexGenApplication;Current Load;OK;HARD;1;OK - load average: 0.12, 0.12, 0.14
+[1657391400] CURRENT SERVICE STATE: RimNexGenApplication;Current Users;OK;HARD;1;USERS OK - 5 users currently logged in
+[1657391400] CURRENT SERVICE STATE: RimNexGenApplication;PING;OK;HARD;1;PING OK - Packet loss = 0%, RTA = 0.85 ms
+[1657391400] CURRENT SERVICE STATE: RimNexGenApplication;SSH;OK;HARD;1;SSH OK - OpenSSH_6.6.1p1 Ubuntu-2ubuntu2.12 (protocol 2.0)
+[1657391400] CURRENT SERVICE STATE: RimNexGenApplication;Swap Usage;OK;HARD;1;SWAP OK - 68% free (2673 MB out of 3967 MB)
+[1657391400] CURRENT SERVICE STATE: RimNexGenDatabase;Current Load;OK;HARD;1;OK - load average: 0.47, 0.20, 0.16
+[1657391400] CURRENT SERVICE STATE: RimNexGenDatabase;Current Users;OK;HARD;1;USERS OK - 5 users currently logged in
+[1657391400] CURRENT SERVICE STATE: RimNexGenDatabase;PING;OK;HARD;1;PING OK - Packet loss = 0%, RTA = 0.73 ms
+[1657391400] CURRENT SERVICE STATE: RimNexGenDatabase;Root Partition;OK;HARD;1;DISK OK - free space: / 33494 MB (65% inode=99%):
+[1657391400] CURRENT SERVICE STATE: RimNexGenDatabase;SSH;OK;HARD;1;SSH OK - OpenSSH_6.6.1p1 Ubuntu-2ubuntu2.10 (protocol 2.0)
+[1657391400] CURRENT SERVICE STATE: RimNexGenDatabase;Swap Usage;OK;HARD;1;SWAP OK - 68% free (2673 MB out of 3967 MB)
+[1657391400] CURRENT SERVICE STATE: RimNexGenDatabase;Total Processes;OK;HARD;1;PROCS OK: 94 processes with STATE = RSZDT
+[1657391400] CURRENT SERVICE STATE: SurenderRnD;Current Load;OK;HARD;1;OK - load average: 0.47, 0.20, 0.16
+[1657391400] CURRENT SERVICE STATE: SurenderRnD;Current Users;OK;HARD;1;USERS OK - 5 users currently logged in
+[1657391400] CURRENT SERVICE STATE: SurenderRnD;HTTP;CRITICAL;HARD;4;CRITICAL - Socket timeout after 10 seconds
+[1657391400] CURRENT SERVICE STATE: SurenderRnD;PING;CRITICAL;HARD;4;PING CRITICAL - Packet loss = 100%
+[1657391400] CURRENT SERVICE STATE: SurenderRnD;Root Partition;OK;HARD;1;DISK OK - free space: / 33494 MB (65% inode=99%):
+[1657391400] CURRENT SERVICE STATE: SurenderRnD;SSH;CRITICAL;HARD;4;CRITICAL - Socket timeout after 10 seconds
+[1657391400] CURRENT SERVICE STATE: SurenderRnD;Swap Usage;OK;HARD;1;SWAP OK - 68% free (2673 MB out of 3967 MB)
+[1657391400] CURRENT SERVICE STATE: SurenderRnD;Total Processes;OK;HARD;1;PROCS OK: 85 processes with STATE = RSZDT
+[1657391400] CURRENT SERVICE STATE: Swathichatbot;Current Load;OK;HARD;1;OK - load average: 0.51, 0.20, 0.16
+[1657391400] CURRENT SERVICE STATE: Swathichatbot;Current Users;OK;HARD;1;USERS OK - 5 users currently logged in
+[1657391400] CURRENT SERVICE STATE: Swathichatbot;PING;OK;HARD;1;PING OK - Packet loss = 0%, RTA = 0.55 ms
+[1657391400] CURRENT SERVICE STATE: Swathichatbot;SSH;OK;HARD;1;SSH OK - OpenSSH_6.6.1p1 Ubuntu-2ubuntu2.8 (protocol 2.0)
+[1657391400] CURRENT SERVICE STATE: Swathichatbot;Swap Usage;OK;HARD;1;SWAP OK - 68% free (2673 MB out of 3967 MB)
+[1657391400] CURRENT SERVICE STATE: Swathichatbot;Total Processes;OK;HARD;1;PROCS OK: 76 processes with STATE = RSZDT
+[1657391400] CURRENT SERVICE STATE: TECHLAB;C:\ Drive Space;WARNING;HARD;3;could not fetch information from server
+[1657391400] CURRENT SERVICE STATE: TECHLAB;CPU Load;WARNING;HARD;3;could not fetch information from server
+[1657391400] CURRENT SERVICE STATE: TECHLAB;Memory Usage;WARNING;HARD;3;could not fetch information from server
+[1657391400] CURRENT SERVICE STATE: TECHLAB;NSClient++ Version;OK;HARD;1;(No output returned from plugin)
+[1657391400] CURRENT SERVICE STATE: TECHLAB;Uptime;WARNING;SOFT;2;could not fetch information from server
+[1657391400] CURRENT SERVICE STATE: TECHLAB;nscp;WARNING;HARD;3;could not fetch information from server
+[1657391400] CURRENT SERVICE STATE: TECHLAB-3D1;C:\ Drive Space;OK;HARD;1;c:\ - total: 371.99 Gb - used: 105.47 Gb (28%) - free 266.52 Gb (72%)
+[1657391400] CURRENT SERVICE STATE: TECHLAB-3D1;CPU Load;OK;HARD;1;CPU Load 44% (5 min average)
+[1657391400] CURRENT SERVICE STATE: TECHLAB-3D1;Memory Usage;OK;HARD;1;Memory usage: total:16030.55 MB - used: 9943.50 MB (62%) - free: 6087.06 MB (38%)
+[1657391400] CURRENT SERVICE STATE: TECHLAB-3D1;NSClient++ Version;OK;HARD;1;NSClient++ 0,4,1,73 2012-12-17
+[1657391400] CURRENT SERVICE STATE: TECHLAB-3D1;Uptime;OK;HARD;1;System Uptime - 103 day(s) 3 hour(s) 36 minute(s)
+[1657391400] CURRENT SERVICE STATE: TECHLAB-3D1;W3SVC;OK;HARD;1;W3SVC: Started
+[1657391400] CURRENT SERVICE STATE: TECHLAB-3D1;nscp;OK;HARD;1;nscp: Started
+[1657391400] CURRENT SERVICE STATE: TECHLABWC-1D1;C:\ Drive Space;OK;HARD;1;c:\ - total: 371.99 Gb - used: 110.40 Gb (30%) - free 261.59 Gb (70%)
+[1657391400] CURRENT SERVICE STATE: TECHLABWC-1D1;CPU Load;OK;HARD;1;CPU Load 17% (5 min average)
+[1657391400] CURRENT SERVICE STATE: TECHLABWC-1D1;Memory Usage;OK;HARD;1;Memory usage: total:9295.49 MB - used: 3679.15 MB (40%) - free: 5616.35 MB (60%)
+[1657391400] CURRENT SERVICE STATE: TECHLABWC-1D1;NSClient++ Version;OK;HARD;1;NSClient++ 0,4,1,73 2012-12-17
+[1657391400] CURRENT SERVICE STATE: TECHLABWC-1D1;Uptime;OK;HARD;1;System Uptime - 24 day(s) 2 hour(s) 8 minute(s)
+[1657391400] CURRENT SERVICE STATE: TECHLABWC-1D1;nscp;OK;HARD;1;nscp: Started
+[1657391400] CURRENT SERVICE STATE: TLW12R2XNCPAN136;C:\ Drive Space;OK;HARD;1;c:\ - total: 49.66 Gb - used: 27.95 Gb (56%) - free 21.71 Gb (44%)
+[1657391400] CURRENT SERVICE STATE: TLW12R2XNCPAN136;CPU Load;OK;HARD;1;CPU Load 0% (5 min average)
+[1657391400] CURRENT SERVICE STATE: TLW12R2XNCPAN136;Memory Usage;OK;HARD;1;Memory usage: total:10428.18 MB - used: 8315.69 MB (80%) - free: 2112.49 MB (20%)
+[1657391400] CURRENT SERVICE STATE: TLW12R2XNCPAN136;NSClient++ Version;OK;HARD;1;NSClient++ 0,4,1,73 2012-12-17
